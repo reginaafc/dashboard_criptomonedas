@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Contenido no visible -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 2</title>
+    <link rel="stylesheet" href="style.css"> <!-- Al inicio para evitar flashear -->
+</head>
+<body>
+    <!-- Presentación -->
+    <header>
+        <h1>Criptomonedas</h1>
+    </header>
+
+    <!-- Corazón -->
+    <main>
+        <section>
+            <input type="text" placeholder="Buscar..." id="buscador"> <!-- Buscador-->
+        </section>
+        <section>
+            <h5 id="mensaje_cargando"> Cargando...</h5>
+            <div id="contenedor_carga"> <!-- Contenedor de carga -->
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Imagen</th>
+                            <th>Nombre y Símbolo</th>
+                            <th>Precio Actual (USD)</th>
+                            <th>Porcentaje de cambio 24h</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo_tabla"> 
+                        <!-- Vacío para js -->
+                    </tbody>
+
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="app.js"></script> <!-- Al final porque es bloqueante -->
+</body>
+</html>

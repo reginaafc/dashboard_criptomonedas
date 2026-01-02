@@ -1,0 +1,57 @@
+body {
+    display: flex;
+    align-items: center; /* Vertical */
+    min-height: 100vh;
+    flex-direction: column;
+    font-family:'Times New Roman', Times, serif;
+}
+
+main {
+    width: 100%;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    background-color: #54582f;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    padding: 25px;
+    width: 100%;
+    font-size: x-large;
+
+}
+
+#buscador {
+    margin: 30px;
+    border-radius: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 400px;
+}
+
+table {
+    width: 90%;
+}
+
+thead {
+    background-color: #bec092;
+}
+
+tbody {
+    background-color: #f8fbca;
+}
+
+td,th {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+#mensaje_cargando{
+    text-align: center;
+    font-size: large;
+    visibility: hidden;
+}
